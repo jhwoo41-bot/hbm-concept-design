@@ -1,0 +1,40 @@
+
+== HBM4 reference (microbump) @ 8 Gb/s per pin
+capacity           64 GB
+bandwidth          2.05 TB/s
+DRAM die thickness 34.7 um
+bank groups needed BL8 2.0 / BL16 1.0, available 4
+power              44 W (DRAM 29, base 15)
+hottest DRAM die   72 C
+pin speed at 95 C  14.0 Gb/s; P10/P50/P90 10.6/13.7/17.7
+
+== HBM5-class, microbump @ 28 Gb/s per pin
+capacity           64 GB
+bandwidth          7.17 TB/s
+DRAM die thickness 34.7 um
+bank groups needed BL8 7.0 / BL16 3.5, available 4
+power              155 W (DRAM 103, base 52)
+hottest DRAM die   150 C
+pin speed at 95 C  14.0 Gb/s; P10/P50/P90 10.6/13.7/17.7
+
+== HBM5-class, hybrid bond @ 28 Gb/s per pin
+capacity           64 GB
+bandwidth          7.17 TB/s
+DRAM die thickness 42.7 um
+bank groups needed BL8 7.0 / BL16 3.5, available 4
+power              155 W (DRAM 103, base 52)
+hottest DRAM die   103 C
+pin speed at 95 C  24.3 Gb/s; P10/P50/P90 19.1/24.0/30.6
+
+== hybrid bond, share of base-die heat removed by a separate path
+0%: hottest DRAM die 103 C, pin speed at 95 C 24.3 Gb/s
+50%: hottest DRAM die 89 C, pin speed at 95 C 31.5 Gb/s
+80%: hottest DRAM die 80 C, pin speed at 95 C 38.4 Gb/s
+
+== assembly yield, 16 layers
+per-layer 98.0% -> stack 72.4%
+per-layer 99.0% -> stack 85.1%
+per-layer 99.5% -> stack 92.3%
+per-layer 99.9% -> stack 98.4%
+
+all checks passed
